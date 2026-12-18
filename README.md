@@ -106,6 +106,87 @@
 
 ---
 
+<h2 align="center"> Open Source Contributions </h2>
+
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+author%3AAndrew-Velox+is%3Amerged+-user%3AAndrew-Velox&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAndrew-Velox%20is%3Amerged%20-user%3AAndrew-Velox&label=merged%20PRs&style=for-the-badge&color=8957e5" alt="Merged PRs" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AAndrew-Velox+is%3Aopen+-user%3AAndrew-Velox&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3AAndrew-Velox%20is%3Aopen%20-user%3AAndrew-Velox&label=in%20review&style=for-the-badge&color=238636" alt="Open PRs" /></a>
+</p>
+
+<table align="center">
+  <tr>
+    <th>Project</th>
+    <th>Contribution</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ziex-dev/ziex">ziex-dev/ziex</a><br/><img src="https://img.shields.io/github/stars/ziex-dev/ziex?style=flat-square" alt="stars" /></td>
+    <td>Core contributor: devtool, IDE, formatter fixes, benchmarks, deploy templates and docs</td>
+    <td><a href="https://github.com/ziex-dev/ziex/pulls?q=is%3Apr+author%3AAndrew-Velox+is%3Amerged"><img src="https://img.shields.io/github/issues-search/ziex-dev/ziex?query=is%3Apr%20author%3AAndrew-Velox%20is%3Amerged&label=merged&style=flat-square&color=8957e5" alt="merged PRs" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/o2sh/onefetch">o2sh/onefetch</a><br/><img src="https://img.shields.io/github/stars/o2sh/onefetch?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/o2sh/onefetch/pull/1979">fix(manifest): use the manifest only when the repo has exactly one</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/o2sh/onefetch/1979?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/elunez/eladmin">elunez/eladmin</a><br/><img src="https://img.shields.io/github/stars/elunez/eladmin?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/elunez/eladmin/pull/952">docs: add English README</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/elunez/eladmin/952?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/rust-lang/rustfmt">rust-lang/rustfmt</a><br/><img src="https://img.shields.io/github/stars/rust-lang/rustfmt?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/rust-lang/rustfmt/pull/7175">fix(imports): keep comments before the semicolon in use statements</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/rust-lang/rustfmt/7175?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/rust-lang/rust-clippy">rust-lang/rust-clippy</a><br/><img src="https://img.shields.io/github/stars/rust-lang/rust-clippy?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/rust-lang/rust-clippy/pull/17846"><code>unnecessary_to_owned</code>: make <code>Cow::into_owned</code> suggestion <code>MaybeIncorrect</code></a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/rust-lang/rust-clippy/17846?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/aaif-goose/goose">aaif-goose/goose</a><br/><img src="https://img.shields.io/github/stars/aaif-goose/goose?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/aaif-goose/goose/pull/14330">fix(summon): list received argument names in the delegate missing-parameter error</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/aaif-goose/goose/14330?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/floci-io/floci">floci-io/floci</a><br/><img src="https://img.shields.io/github/stars/floci-io/floci?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/floci-io/floci/pull/11480">fix(sns): make DeleteTopic succeed for a topic that does not exist</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/floci-io/floci/11480?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/modelcontextprotocol/rust-sdk">modelcontextprotocol/rust-sdk</a><br/><img src="https://img.shields.io/github/stars/modelcontextprotocol/rust-sdk?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/modelcontextprotocol/rust-sdk/pull/1699">fix(macros): keep hand-written <code>list_prompts</code> and <code>get_prompt</code> under <code>#[prompt_handler]</code></a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/modelcontextprotocol/rust-sdk/1699?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/misskey-dev/misskey">misskey-dev/misskey</a><br/><img src="https://img.shields.io/github/stars/misskey-dev/misskey?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/misskey-dev/misskey/pull/18006">fix(frontend): prevent scheduling a note in the past</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/misskey-dev/misskey/18006?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a><br/><img src="https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/NousResearch/hermes-agent/pull/51306">docs: add Bangla (bn-BD) translation for README</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/NousResearch/hermes-agent/51306?style=flat-square&label=" alt="status" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/lyswhut/lx-music-desktop">lyswhut/lx-music-desktop</a><br/><img src="https://img.shields.io/github/stars/lyswhut/lx-music-desktop?style=flat-square" alt="stars" /></td>
+    <td><a href="https://github.com/lyswhut/lx-music-desktop/pull/3025">docs: add English README</a></td>
+    <td><img src="https://img.shields.io/github/pulls/detail/state/lyswhut/lx-music-desktop/3025?style=flat-square&label=" alt="status" /></td>
+  </tr>
+</table>
+
+<p align="center">
+  Also merged in
+  <a href="https://github.com/rust-unofficial/awesome-rust/pull/2430">awesome-rust</a>,
+  <a href="https://github.com/C-BJ/awesome-zig/pull/93">awesome-zig</a>,
+  <a href="https://github.com/beucismis/awesome-fetch/pull/217">awesome-fetch</a>,
+  <a href="https://github.com/zig-community/user-map/pull/219">zig-community/user-map</a> and
+  <a href="https://github.com/GreenUniversityComputerClub/gucc/pulls?q=is%3Apr+author%3AAndrew-Velox+is%3Amerged">GreenUniversityComputerClub/gucc</a>
+</p>
+
+---
+
 <h2 align="center"> Languages-Frameworks-Tools </h2>
 <br/>
 
