@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mohabbat&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 121, Total Commits  : 2535, Total PRs: 67, Total Issues: 9, Contributed to (last year): 22</desc>
+        <desc id="descId">Total Stars Earned: 120, Total Commits  : 2536, Total PRs: 67, Total Issues: 9, Contributed to (last year): 22</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.83061852488348;
+        stroke-dashoffset: 89.96970389119463;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >121</text>
+      >120</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
